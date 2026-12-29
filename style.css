@@ -1,0 +1,181 @@
+
+/* General Styling */
+body {
+    background-color: #f4f8fc;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+.header {
+    background-color: #123c70;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    text-align: left;
+}
+
+/* College Logo */
+.header img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 8px;
+    padding: 5px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+.header p {
+    margin: 2px;
+    font-size: 13px;
+}
+
+/* Navigation */
+nav {
+    background-color: #1769aa;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Descendant Selector */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #cce5ff;
+    text-decoration: underline;
+}
+
+/* ID Selector */
+#home {
+    text-align: center;
+    padding: 45px 20px;
+    background-color: #e4f1fc;
+}
+
+/* Grouping Selector */
+h2, h3 {
+    color: #174a85;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #123c70 !important;
+}
+
+/* Courses */
+#courses {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* Flexbox */
+.course-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Class Selector */
+.course-card {
+    background-color: white;
+    width: 230px;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #cbdced;
+    border-radius: 10px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px #d5e1ed;
+}
+
+.course-card:hover {
+    background-color: #e4f1fc;
+}
+
+/* About and Contact */
+#about, #contact {
+    text-align: center;
+    padding: 30px;
+    margin: 15px;
+    background-color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #123c70;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 800px) {
+
+    body {
+        background-color: lightgreen;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        background-color: rgb(105, 31, 31);
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        background-color: rgb(176, 147, 227);
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    #home {
+        background-color: pink;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 90%;
+        background-color: lightyellow;
+    }
+
+    #about, #contact {
+        background-color: lightyellow;
+    }
+
+    footer {
+        background-color: black;
+    }
+}
